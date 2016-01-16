@@ -5,7 +5,8 @@
 - Push to github.
 - Wait for travis.
 - Tag x.x.0
-- Release:
+- Release
+- git log 0.x.0..0.x.0 --pretty=oneline
 
 ```
 ## Features
