@@ -7,6 +7,7 @@
 - Tag x.x.0
 - Release
 - git log 0.x.0..0.x.0 --pretty=oneline
+- Bump master version.
 
 ```
 ## Features
